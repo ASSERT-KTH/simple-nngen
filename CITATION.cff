@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: simple-nngen
+repository-code: https://github.com/ASSERT-KTH/simple-nngen
+authors:
+- family-names: Etemadi
+  given-names: Khashayar
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: conference-paper
+  title: On the Relevance of Cross-project Learning with Nearest Neighbours for Commit Message Generation
+  authors:
+  - family-names: Etemadi
+    given-names: Khashayar
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2020
+  collection-title: Proceedings - 2020 IEEE/ACM 42nd International Conference on Software Engineering Workshops, ICSEW 2020
+  doi: 10.1145/3387940.3391488
+  url: https://arxiv.org/abs/2010.01924
+  identifiers:
+  - type: other
+    value: arXiv:2010.01924
